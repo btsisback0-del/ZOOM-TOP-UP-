@@ -1,7 +1,6 @@
 {
   "logo": null,
   "ffBanner": null,
-  "ffPackages": null,
   "banners": null,
   "quick": [
     {
@@ -16,5 +15,10 @@
       "label": "YouTube",
       "url": ""
     }
-  ]
+  ],
+  "images": null,
+  "prod": null,
+  "texts": {
+    "sec1": "ZOOM TOPUP"
+  }
 }
